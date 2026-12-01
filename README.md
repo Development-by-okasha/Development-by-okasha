@@ -46,17 +46,20 @@ I’m a Software Engineer and Founder of Codoxa Studio with 3+ years of professi
 <img src="https://skillicons.dev/icons?i=unity,git,github,figma,postman,vercel&amp;theme=dark" alt="Mobile, games & workflow"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/React%20Native-Mobile-087EA4?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React Native"/> <img src="https://img.shields.io/badge/Redux%20Toolkit-State-764ABC?style=for-the-badge&amp;logo=redux&amp;logoColor=white" alt="Redux Toolkit"/>
-</div>💼 Professional experience
-Project	Stack	Engineering highlights
-Horse Management SaaS	Laravel · Vue · MySQL	Multi-tenant workflows, vaccination tracking, documents and reminders
-Family Safety Mobile App	React Native · REST	Real-time location sharing and background tracking
-Offline Vehicle Inspection	React Native · Redux	QR/barcode scanning, offline workflows and automatic sync
-Employee Management	React · Django · MySQL	Task workflows, time tracking and role-based access
-Digital Billboard	React · Vite	Figma-to-code interfaces for public displays
-ReevGS GPS Tracking	React · Vite	Interactive 3D models in a live GPS dashboard
+</div>
 
+---
 
-📊 GitHub activity
+## 💼 Professional Experience
+
+| Project | Stack | Engineering Highlights |
+| :--- | :--- | :--- |
+| Horse Management SaaS | Laravel · Vue · MySQL | Multi-tenant workflows, vaccination tracking, documents and reminders |
+| Family Safety Mobile App | React Native · REST | Real-time location sharing and background tracking |
+| Offline Vehicle Inspection | React Native · Redux | QR/barcode scanning, offline workflows and automatic sync |
+| Employee Management | React · Django · MySQL | Task workflows, time tracking and role-based access |
+| Digital Billboard | React · Vite | Figma-to-code interfaces for public displays |
+| ReevGS GPS Tracking | React · Vite | Interactive 3D models in a live GPS dashboard |
 
 ---
 
@@ -65,27 +68,22 @@ ReevGS GPS Tracking	React · Vite	Interactive 3D models in a live GPS dashboard
 <div align="center">
 
 <img src="./assets/stats.svg" width="49%" alt="GitHub Statistics"/>
-<img src="./assets/languages.svg" width="41%" alt="Most Used Languages"/>
+<img src="./assets/languages.svg" width="40%" alt="Most Used Languages"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=Development-by-okasha&theme=tokyonight&hide_border=true" width="90%" alt="Contribution Streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Development-by-okasha&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Contribution Activity"/>
+<img src="https://streak-stats.demolab.com/?user=Development-by-okasha&theme=tokyonight&hide_border=true" width="75%" alt="Contribution Streak"/>
 
 </div>
 
 ---
-<!-- After the snake workflow runs successfully, uncomment the block below. -->
-<!--
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Development-by-okasha/Development-by-okasha/output/github-snake-dark.svg"/>
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Development-by-okasha/Development-by-okasha/output/github-snake.svg"/>
-</picture>
---><div align="center">
+
+<div align="center">
+
 <a href="https://github.com/Development-by-okasha?tab=repositories"><b>Explore my repositories ↗</b></a>
+
 <br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6366f1,100:a855f7&amp;height=90&amp;section=footer" alt="Gradient footer"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:a855f7&height=90&section=footer" width="100%" alt="Gradient footer"/>
+
 </div>
