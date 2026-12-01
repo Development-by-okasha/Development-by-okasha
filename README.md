@@ -57,12 +57,28 @@ ReevGS GPS Tracking	React · Vite	Interactive 3D models in a live GPS dashboard
 
 
 📊 GitHub activity
+
+---
+
+## 📊 GitHub Activity
+
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Development-by-okasha&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=Development-by-okasha&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Development-by-okasha&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository languages"/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Development-by-okasha&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution activity graph"/>
-</div><!-- After the snake workflow runs successfully, uncomment the block below. -->
+
+<img src="./assets/stats.svg" width="49%" alt="GitHub Statistics"/>
+<img src="./assets/languages.svg" width="41%" alt="Most Used Languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Development-by-okasha&theme=tokyonight&hide_border=true" width="90%" alt="Contribution Streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Development-by-okasha&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Contribution Activity"/>
+
+</div>
+
+---
+<!-- After the snake workflow runs successfully, uncomment the block below. -->
 <!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Development-by-okasha/Development-by-okasha/output/github-snake-dark.svg"/>
